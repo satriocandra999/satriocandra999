@@ -8,11 +8,6 @@
 ### Spatial & Geospatial Analytics
 ### Impact Evaluation
 
-## Featured Projects
-### 1. Blue Economy & Capture Fisheries Determinants — Kepulauan Riau (Panel Data)
-### 2. Provincial Spatial Heterogeneity Analysis — Indonesia (GWPR)
-### 3. Policy / Program Impact Evaluation (Difference-in-Differences)
-
 ## Publications
 
 ## Services & Collaboration
